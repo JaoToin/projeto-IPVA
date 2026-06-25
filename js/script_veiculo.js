@@ -61,6 +61,6 @@ const listVeiculo = () => {
     //13.percorrendo o array com a estrutura de repetição foreach
 
     veiculos.forEach((elem, i)=>{
-        divResult.innerHTML += `<div class='item-veiculos'> ${i + 1} - ${elem.modelos} --${elem.marcas}  -- ${elem.placas} --  ${elem.anos} -- ${parseFloat(elem.valores).toFixed(2).replace('.',',')} -- O VALOR DO SEGURO SERA R$ ${parseFloat(elem.valores * 0.10).toFixed(2).replace('.',',')} -- ${descontoIPVA(elem)} </div> <br>`
+        divResult.innerHTML += `<div class='item-veiculos'> ${i + 1} - MODELO DO CARRO: ${elem.modelos} -- MARCA DO CARRO:${elem.marcas}  -- PLACA DO CARRO: ${elem.placas} -- ANOS APOS A FABRICAÇÃO: ${elem.anos} -- VALOR DO CARRO:${parseFloat(elem.valores).toFixed(2).replace('.',',')} -- O VALOR DO SEGURO SERA R$ ${parseFloat(elem.valores * 0.10).toFixed(2).replace('.',',')} -- ${descontoIPVA(elem)} </div> <br>`
     })
 }
